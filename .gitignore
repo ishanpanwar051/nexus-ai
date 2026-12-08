@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Local Databases
+.env
+.env.local
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+npm-debug.log*
+*.tsbuildinfo
+
+# Deploy scratch
+.vercel/
+.railway/
+
+# OS / IDE / Scratch
+.DS_Store
+Thumbs.db
+powershell.cmd
